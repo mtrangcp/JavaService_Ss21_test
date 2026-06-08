@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: base_spring_boot
+  datasource:
+    url: jdbc:mysql://localhost:3307/base_core?createDatabaseIfNotExist=true
+    username: root
+    password: 123456
+  jpa:
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+        implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+jwt:
+  secret:
+    key: daylachuoimahoabimatrikkei0987654321dacbietracroi
+  expired:
+    access: 864000
+    refresh: 604800000
